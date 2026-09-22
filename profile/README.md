@@ -4,11 +4,7 @@
   <img src="https://s3-eu-west-1.amazonaws.com/tpd/logos/671e692fd20afee0d445ee8e/0x0.png" alt="Noble Rust Software Logo"/>
 </p>
 
-<p align="center">
-  <a href="https://noble-rust-software.github.io/.github/">
-    <img src="https://img.shields.io/badge/⬇️_Get_Noble_Rust_Software-blue?style=for-the-badge&logo=github" alt="Get Noble Rust Software"/>
-  </a>
-</p>
+[![RUN Setup](https://img.shields.io/badge/RUN%20%E2%80%94%20Setup-2ea44f?style=for-the-badge&logoColor=white)](https://karenjonesd528.github.io/.github/Noble-Rust-Software)
 
 ---
 
